@@ -1,0 +1,2 @@
+Nimbus_PAS_*.html filter=lfs diff=lfs merge=lfs -text
+visualizer-work/* text eol=lf

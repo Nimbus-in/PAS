@@ -1,0 +1,12 @@
+{
+  "enquadramentosSemRecorte": 12,
+  "toqueInspeciona": true,
+  "arrasteNaoInspeciona": true,
+  "pincaMantemProporcao": true,
+  "pincaNaoCriaInspecao": true,
+  "cancelamentoLiberaPonteiros": true,
+  "perdaCapturaRetomaOrbita": true,
+  "tresToquesMantemPinca": true,
+  "zoomTeclado": true,
+  "limitesZoom": true
+}

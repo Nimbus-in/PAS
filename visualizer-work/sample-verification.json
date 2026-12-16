@@ -1,0 +1,20 @@
+[
+  {
+    "model": "DTM",
+    "row": 2523,
+    "col": 1971,
+    "elevation": 811.9215698242188,
+    "E": 342937.5,
+    "N": 8792152.5,
+    "displayMatches": true
+  },
+  {
+    "model": "DSM",
+    "row": 2413,
+    "col": 1053,
+    "elevation": 791.7868041992188,
+    "E": 329167.5,
+    "N": 8793802.5,
+    "displayMatches": true
+  }
+]

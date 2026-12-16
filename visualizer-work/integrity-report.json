@@ -1,0 +1,14 @@
+{
+  "source": "Nimbus_PAS_3D_ULTRA_DTM_DSM_V12_BALANCED_PCA.html",
+  "output": "Nimbus_PAS_3D_ULTRA_DTM_DSM_V13_VISUAL.html",
+  "sourceSha256": "e8a5ac2cf3e1b1239ae81af1cf2e48771b0275a60f95f96ba674bc459cc71a65",
+  "outputSha256": "6bbb4b987236d6c0dd4e835ad901ad3c368b420dcbde15279aec94de19207030",
+  "embeddedDataBlocksUnchanged": 20,
+  "threeJsLibraryUnchanged": true,
+  "elevationDecodingUnchanged": true,
+  "nativeMeshCoordinatesUnchanged": true,
+  "textureSamplingUnchanged": true,
+  "terrainShaderUnchanged": true,
+  "sourceBytes": 235632911,
+  "outputBytes": 235658136
+}
