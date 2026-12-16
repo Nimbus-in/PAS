@@ -4,3 +4,4 @@
 /visualizer-work/three.js
 /visualizer-work/metadata.json
 __pycache__/
+node_modules/
