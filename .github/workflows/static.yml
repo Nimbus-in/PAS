@@ -3,7 +3,6 @@ name: Deploy Nimbus PAS 3D to GitHub Pages
 on:
   push:
     branches: ["main"]
-
   workflow_dispatch:
 
 permissions:
@@ -29,11 +28,23 @@ jobs:
         with:
           lfs: true
 
+      - name: Download Git LFS files
+        run: |
+          git lfs install
+          git lfs pull --include="public/index.html" --exclude=""
+          git lfs checkout public/index.html
+
       - name: Verify application
         run: |
-          test -f public/index.html
-          ls -lh public/
-          du -sh public/
+          test -s public/index.html
+          ls -lh public/index.html
+
+          if head -c 200 public/index.html | grep -q "version https://git-lfs.github.com/spec/v1"; then
+            echo "ERROR: Git LFS pointer detected!"
+            exit 1
+          fi
+
+          echo "HTML ready for deployment."
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
